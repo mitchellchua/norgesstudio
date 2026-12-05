@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://norgesstudio.com/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://norgesstudio.com/no/"/>
+    <xhtml:link rel="alternate" hreflang="en-MY" href="https://norgesstudio.com/my/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norgesstudio.com/"/>
+  </url>
+  <url>
+    <loc>https://norgesstudio.com/no/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://norgesstudio.com/no/"/>
+    <xhtml:link rel="alternate" hreflang="en-MY" href="https://norgesstudio.com/my/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norgesstudio.com/"/>
+  </url>
+  <url>
+    <loc>https://norgesstudio.com/my/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://norgesstudio.com/no/"/>
+    <xhtml:link rel="alternate" hreflang="en-MY" href="https://norgesstudio.com/my/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norgesstudio.com/"/>
+  </url>
+</urlset>
